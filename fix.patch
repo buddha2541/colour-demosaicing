@@ -1,0 +1,39 @@
+diff --git a/colour_demosaicing/bayer/demosaicing/bilinear.py b/colour_demosaicing/bayer/demosaicing/bilinear.py
+index ad37e34..e458b64 100644
+--- a/colour_demosaicing/bayer/demosaicing/bilinear.py
++++ b/colour_demosaicing/bayer/demosaicing/bilinear.py
+@@ -22,7 +22,7 @@ if typing.TYPE_CHECKING:
+     from colour.hints import ArrayLike, Literal
+ 
+ from colour.utilities import as_float_array, tstack
+-from scipy.ndimage.filters import convolve
++from scipy.ndimage import convolve
+ 
+ from colour_demosaicing.bayer import masks_CFA_Bayer
+ 
+diff --git a/colour_demosaicing/bayer/demosaicing/malvar2004.py b/colour_demosaicing/bayer/demosaicing/malvar2004.py
+index 82975bf..550fbf4 100644
+--- a/colour_demosaicing/bayer/demosaicing/malvar2004.py
++++ b/colour_demosaicing/bayer/demosaicing/malvar2004.py
+@@ -24,7 +24,7 @@ if typing.TYPE_CHECKING:
+     from colour.hints import ArrayLike, Literal
+ 
+ from colour.utilities import as_float_array, ones, tstack
+-from scipy.ndimage.filters import convolve
++from scipy.ndimage import convolve
+ 
+ from colour_demosaicing.bayer import masks_CFA_Bayer
+ 
+diff --git a/colour_demosaicing/bayer/demosaicing/menon2007.py b/colour_demosaicing/bayer/demosaicing/menon2007.py
+index d9f6368..9c6a51b 100644
+--- a/colour_demosaicing/bayer/demosaicing/menon2007.py
++++ b/colour_demosaicing/bayer/demosaicing/menon2007.py
+@@ -23,7 +23,7 @@ if typing.TYPE_CHECKING:
+     from colour.hints import ArrayLike, Literal
+ 
+ from colour.utilities import as_float_array, ones, tsplit, tstack
+-from scipy.ndimage.filters import convolve, convolve1d
++from scipy.ndimage import convolve, convolve1d
+ 
+ from colour_demosaicing.bayer import masks_CFA_Bayer
+ 
